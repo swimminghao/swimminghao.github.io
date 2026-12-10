@@ -1584,6 +1584,141 @@
   
 
   <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="http://example.com/posts/1ed54b1d/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/lion.png">
+      <meta itemprop="name" content="swimminghao">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="swimminghao's blog">
+      <meta itemprop="description" content="swimminghao的学习博客">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="undefined | swimminghao's blog">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/posts/1ed54b1d/" class="post-title-link" itemprop="url">git对比两个分支</a>
+        </h2>
+
+        <div class="post-meta-container">
+
+          
+
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2022-02-28 19:57:47" itemprop="dateCreated datePublished" datetime="2022-02-28T19:57:47+08:00">2022-02-28</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2022-03-11 11:12:36" itemprop="dateModified" datetime="2022-03-11T11:12:36+08:00">2022-03-11</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E6%8A%80%E6%9C%AF/" itemprop="url" rel="index"><span itemprop="name">技术</span></a>
+        </span>
+    </span>
+
+  
+  
+  <span class="post-meta-item">
+    
+    <span class="post-meta-item-icon">
+      <i class="far fa-comment"></i>
+    </span>
+    <span class="post-meta-item-text">Waline：</span>
+  
+    <a title="waline" href="/posts/1ed54b1d/#waline-comments" itemprop="discussionUrl">
+      <span class="post-comments-count waline-comment-count" id="/posts/1ed54b1d/" data-xid="/posts/1ed54b1d/" itemprop="commentCount"></span>
+    </a>
+  </span>
+  
+  
+    <span class="post-meta-break"></span>
+    <span class="post-meta-item" title="本文字数">
+      <span class="post-meta-item-icon">
+        <i class="far fa-file-word"></i>
+      </span>
+      <span class="post-meta-item-text">本文字数：</span>
+      <span>477</span>
+    </span>
+    <span class="post-meta-item" title="阅读时长">
+      <span class="post-meta-item-icon">
+        <i class="far fa-clock"></i>
+      </span>
+      <span class="post-meta-item-text">阅读时长 &asymp;</span>
+      <span>1 分钟</span>
+    </span>
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h1 id="git-对比两个分支差异"><a href="#git-对比两个分支差异" class="headerlink" title="git 对比两个分支差异"></a>git 对比两个分支差异</h1><h3 id="1-显示出branch1和branch2中差异的部分"><a href="#1-显示出branch1和branch2中差异的部分" class="headerlink" title="1. 显示出branch1和branch2中差异的部分"></a>1. 显示出branch1和branch2中差异的部分</h3>  <figure class="highlight mipsasm"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git <span class="keyword">diff </span><span class="keyword">branch1 </span><span class="keyword">branch2 </span>--stat</span><br></pre></td></tr></table></figure>
+
+<h3 id="2-显示指定文件的详细差异"><a href="#2-显示指定文件的详细差异" class="headerlink" title="2. 显示指定文件的详细差异"></a>2. 显示指定文件的详细差异</h3>  <figure class="highlight mipsasm"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git <span class="keyword">diff </span><span class="keyword">branch1 </span><span class="keyword">branch2 </span>具体文件路径</span><br></pre></td></tr></table></figure>
+
+<h3 id="3-显示出所有有差异的文件的详细差异"><a href="#3-显示出所有有差异的文件的详细差异" class="headerlink" title="3. 显示出所有有差异的文件的详细差异"></a>3. 显示出所有有差异的文件的详细差异</h3>  <figure class="highlight mipsasm"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git <span class="keyword">diff </span><span class="keyword">branch1 </span><span class="keyword">branch2</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="4-查看branch1分支有，而branch2中没有的log"><a href="#4-查看branch1分支有，而branch2中没有的log" class="headerlink" title="4. 查看branch1分支有，而branch2中没有的log"></a>4. 查看branch1分支有，而branch2中没有的log</h3>  <figure class="highlight 1c"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">log</span> branch1 ^branch2</span><br></pre></td></tr></table></figure>
+
+<h3 id="5-查看branch2中比branch1中多提交了哪些内容"><a href="#5-查看branch2中比branch1中多提交了哪些内容" class="headerlink" title="5. 查看branch2中比branch1中多提交了哪些内容"></a>5. 查看branch2中比branch1中多提交了哪些内容</h3>  <figure class="highlight gams"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="title">git</span></span> <span class="built_in">log</span> branch1..branch2`</span><br></pre></td></tr></table></figure>
+<p>  <strong>注意，列出来的是两个点后边（此处即dev）多提交的内容。</strong></p>
+<h3 id="6-不知道谁提交的多谁提交的少，单纯想知道有是吗不一样"><a href="#6-不知道谁提交的多谁提交的少，单纯想知道有是吗不一样" class="headerlink" title="6. 不知道谁提交的多谁提交的少，单纯想知道有是吗不一样"></a>6. 不知道谁提交的多谁提交的少，单纯想知道有是吗不一样</h3>  <figure class="highlight gams"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="title">git</span></span> <span class="built_in">log</span> branch1...branch2</span><br></pre></td></tr></table></figure>
+
+<h3 id="7-在上述情况下，在显示出没个提交是在哪个分支上"><a href="#7-在上述情况下，在显示出没个提交是在哪个分支上" class="headerlink" title="7. 在上述情况下，在显示出没个提交是在哪个分支上"></a>7. 在上述情况下，在显示出没个提交是在哪个分支上</h3>  <figure class="highlight gams"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="title">git</span></span> <span class="built_in">log</span> --lefg-right branch1...branch2</span><br></pre></td></tr></table></figure>
+<p>  <strong>注意 commit 后面的箭头，根据我们在 –left-right branch1…branch2 的顺序，左箭头 &lt; 表示是 branch1 的，右箭头 &gt; 表示是branch2的。</strong></p>
+
+      
+    </div>
+
+    
+    
+    
+
+
+    <div>
+      
+    </div>
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>l
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
     <link itemprop="mainEntityOfPage" href="http://example.com/posts/e5591b74/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
@@ -1708,141 +1843,6 @@
 <figure class="highlight css"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">error: src refspec master does not match any.</span><br></pre></td></tr></table></figure>
 
 <p>为什么会有这个报错呢？原因其实很简单，在没有使用 <code>git commit</code> 之前，由于这是一个新创建的<code>git</code>仓库，没有<code>master brench</code>，也就是并没有一个工作树可供推送至远程仓库，所以自然也就出错啦。</p>
-
-      
-    </div>
-
-    
-    
-    
-
-
-    <div>
-      
-    </div>
-
-    <footer class="post-footer">
-        <div class="post-eof"></div>
-      
-    </footer>
-  </article>
-</div>l
-
-
-
-
-    
-
-
-<div class="post-block">
-  
-  
-
-  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
-    <link itemprop="mainEntityOfPage" href="http://example.com/posts/1ed54b1d/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/lion.png">
-      <meta itemprop="name" content="swimminghao">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="swimminghao's blog">
-      <meta itemprop="description" content="swimminghao的学习博客">
-    </span>
-
-    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="undefined | swimminghao's blog">
-      <meta itemprop="description" content="">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          <a href="/posts/1ed54b1d/" class="post-title-link" itemprop="url">git对比两个分支</a>
-        </h2>
-
-        <div class="post-meta-container">
-
-          
-
-          <div class="post-meta">
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-calendar"></i>
-      </span>
-      <span class="post-meta-item-text">发表于</span>
-
-      <time title="创建时间：2022-02-28 19:57:47" itemprop="dateCreated datePublished" datetime="2022-02-28T19:57:47+08:00">2022-02-28</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-calendar-check"></i>
-      </span>
-      <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2022-03-11 11:12:36" itemprop="dateModified" datetime="2022-03-11T11:12:36+08:00">2022-03-11</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-folder"></i>
-      </span>
-      <span class="post-meta-item-text">分类于</span>
-        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/%E6%8A%80%E6%9C%AF/" itemprop="url" rel="index"><span itemprop="name">技术</span></a>
-        </span>
-    </span>
-
-  
-  
-  <span class="post-meta-item">
-    
-    <span class="post-meta-item-icon">
-      <i class="far fa-comment"></i>
-    </span>
-    <span class="post-meta-item-text">Waline：</span>
-  
-    <a title="waline" href="/posts/1ed54b1d/#waline-comments" itemprop="discussionUrl">
-      <span class="post-comments-count waline-comment-count" id="/posts/1ed54b1d/" data-xid="/posts/1ed54b1d/" itemprop="commentCount"></span>
-    </a>
-  </span>
-  
-  
-    <span class="post-meta-break"></span>
-    <span class="post-meta-item" title="本文字数">
-      <span class="post-meta-item-icon">
-        <i class="far fa-file-word"></i>
-      </span>
-      <span class="post-meta-item-text">本文字数：</span>
-      <span>477</span>
-    </span>
-    <span class="post-meta-item" title="阅读时长">
-      <span class="post-meta-item-icon">
-        <i class="far fa-clock"></i>
-      </span>
-      <span class="post-meta-item-text">阅读时长 &asymp;</span>
-      <span>1 分钟</span>
-    </span>
-</div>
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-          <h1 id="git-对比两个分支差异"><a href="#git-对比两个分支差异" class="headerlink" title="git 对比两个分支差异"></a>git 对比两个分支差异</h1><h3 id="1-显示出branch1和branch2中差异的部分"><a href="#1-显示出branch1和branch2中差异的部分" class="headerlink" title="1. 显示出branch1和branch2中差异的部分"></a>1. 显示出branch1和branch2中差异的部分</h3>  <figure class="highlight mipsasm"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git <span class="keyword">diff </span><span class="keyword">branch1 </span><span class="keyword">branch2 </span>--stat</span><br></pre></td></tr></table></figure>
-
-<h3 id="2-显示指定文件的详细差异"><a href="#2-显示指定文件的详细差异" class="headerlink" title="2. 显示指定文件的详细差异"></a>2. 显示指定文件的详细差异</h3>  <figure class="highlight mipsasm"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git <span class="keyword">diff </span><span class="keyword">branch1 </span><span class="keyword">branch2 </span>具体文件路径</span><br></pre></td></tr></table></figure>
-
-<h3 id="3-显示出所有有差异的文件的详细差异"><a href="#3-显示出所有有差异的文件的详细差异" class="headerlink" title="3. 显示出所有有差异的文件的详细差异"></a>3. 显示出所有有差异的文件的详细差异</h3>  <figure class="highlight mipsasm"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git <span class="keyword">diff </span><span class="keyword">branch1 </span><span class="keyword">branch2</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="4-查看branch1分支有，而branch2中没有的log"><a href="#4-查看branch1分支有，而branch2中没有的log" class="headerlink" title="4. 查看branch1分支有，而branch2中没有的log"></a>4. 查看branch1分支有，而branch2中没有的log</h3>  <figure class="highlight 1c"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">log</span> branch1 ^branch2</span><br></pre></td></tr></table></figure>
-
-<h3 id="5-查看branch2中比branch1中多提交了哪些内容"><a href="#5-查看branch2中比branch1中多提交了哪些内容" class="headerlink" title="5. 查看branch2中比branch1中多提交了哪些内容"></a>5. 查看branch2中比branch1中多提交了哪些内容</h3>  <figure class="highlight gams"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="title">git</span></span> <span class="built_in">log</span> branch1..branch2`</span><br></pre></td></tr></table></figure>
-<p>  <strong>注意，列出来的是两个点后边（此处即dev）多提交的内容。</strong></p>
-<h3 id="6-不知道谁提交的多谁提交的少，单纯想知道有是吗不一样"><a href="#6-不知道谁提交的多谁提交的少，单纯想知道有是吗不一样" class="headerlink" title="6. 不知道谁提交的多谁提交的少，单纯想知道有是吗不一样"></a>6. 不知道谁提交的多谁提交的少，单纯想知道有是吗不一样</h3>  <figure class="highlight gams"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="title">git</span></span> <span class="built_in">log</span> branch1...branch2</span><br></pre></td></tr></table></figure>
-
-<h3 id="7-在上述情况下，在显示出没个提交是在哪个分支上"><a href="#7-在上述情况下，在显示出没个提交是在哪个分支上" class="headerlink" title="7. 在上述情况下，在显示出没个提交是在哪个分支上"></a>7. 在上述情况下，在显示出没个提交是在哪个分支上</h3>  <figure class="highlight gams"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="title">git</span></span> <span class="built_in">log</span> --lefg-right branch1...branch2</span><br></pre></td></tr></table></figure>
-<p>  <strong>注意 commit 后面的箭头，根据我们在 –left-right branch1…branch2 的顺序，左箭头 &lt; 表示是 branch1 的，右箭头 &gt; 表示是branch2的。</strong></p>
 
       
     </div>
