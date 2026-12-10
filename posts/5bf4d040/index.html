@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
-<meta name="theme-color" content="#222"><meta name="generator" content="Hexo 6.0.0">
+<meta name="theme-color" content="#222"><meta name="generator" content="Hexo 6.3.0">
 
 
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
@@ -22,12 +22,12 @@
 
 <script class="next-config" data-name="main" type="application/json">{"hostname":"example.com","root":"/","images":"/images","scheme":"Pisces","darkmode":false,"version":"8.10.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12},"copycode":true,"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js"></script>
 
-    <meta name="description" content="线程与进程一、进程 计算机内存空间   ​        用户空间装着用户进程需要使用的资源，比如你在程序代码里开一个数组， 这个数组肯定存在用户空间;内核空间存放内核进程需要加载的系统资源， 这一些资源一般是不允许用户访问的。但是注意有的用户进程会共享一些内 核空间的资源，比如一些动态链接库等等。  对于操作系统，进程就是一个数据结构，直接看 Linux 的源码: 123456789101112">
+    <meta name="description" content="线程与进程一、进程 计算机内存空间   ​		用户空间装着用户进程需要使用的资源，比如你在程序代码里开一个数组， 这个数组肯定存在用户空间;内核空间存放内核进程需要加载的系统资源， 这一些资源一般是不允许用户访问的。但是注意有的用户进程会共享一些内 核空间的资源，比如一些动态链接库等等。  对于操作系统，进程就是一个数据结构，直接看 Linux 的源码: 123456789101112struct">
 <meta property="og:type" content="article">
 <meta property="og:title" content="线程与进程">
 <meta property="og:url" content="http://example.com/posts/5bf4d040/index.html">
 <meta property="og:site_name" content="swimminghao&#39;s blog">
-<meta property="og:description" content="线程与进程一、进程 计算机内存空间   ​        用户空间装着用户进程需要使用的资源，比如你在程序代码里开一个数组， 这个数组肯定存在用户空间;内核空间存放内核进程需要加载的系统资源， 这一些资源一般是不允许用户访问的。但是注意有的用户进程会共享一些内 核空间的资源，比如一些动态链接库等等。  对于操作系统，进程就是一个数据结构，直接看 Linux 的源码: 123456789101112">
+<meta property="og:description" content="线程与进程一、进程 计算机内存空间   ​		用户空间装着用户进程需要使用的资源，比如你在程序代码里开一个数组， 这个数组肯定存在用户空间;内核空间存放内核进程需要加载的系统资源， 这一些资源一般是不允许用户访问的。但是注意有的用户进程会共享一些内 核空间的资源，比如一些动态链接库等等。  对于操作系统，进程就是一个数据结构，直接看 Linux 的源码: 123456789101112struct">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://cdn.jsdelivr.net/gh/swimminghao/picture@main/img/RqW68w_20210909173200.png">
 <meta property="og:image" content="https://cdn.jsdelivr.net/gh/swimminghao/picture@main/img/image-20210909224717097_20210909224717.png">
@@ -110,9 +110,9 @@
   <ul class="main-menu menu">
         <li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li>
         <li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li>
-        <li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签<span class="badge">52</span></a></li>
-        <li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类<span class="badge">17</span></a></li>
-        <li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档<span class="badge">273</span></a></li>
+        <li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签<span class="badge">70</span></a></li>
+        <li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类<span class="badge">23</span></a></li>
+        <li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档<span class="badge">297</span></a></li>
         <li class="menu-item menu-item-sitemap"><a href="/sitemap.xml" rel="section"><i class="fa fa-sitemap fa-fw"></i>站点地图</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
@@ -185,18 +185,18 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">273</span>
+          <span class="site-state-item-count">297</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
       <div class="site-state-item site-state-categories">
           <a href="/categories/">
-        <span class="site-state-item-count">17</span>
+        <span class="site-state-item-count">23</span>
         <span class="site-state-item-name">分类</span></a>
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">52</span>
+        <span class="site-state-item-count">70</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -228,28 +228,28 @@
 	</div>
 	<ul class="links-of-blogroll-list recent-posts-list">
 	        <li class="my-links-of-blogroll-item">
-		    <a href="/posts/cdb8f127/" title="如何在MacOS上安装Doom Emacs" target="">
-		    如何在MacOS上安装Doom Emacs
+		    <a href="/posts/2c3c3b96/" title="二分查找统一框架" target="">
+		    二分查找统一框架
 		    </a>
 		</li>
 	        <li class="my-links-of-blogroll-item">
-		    <a href="/posts/ce2466fb/" title="解决 Parallels Desktop 17 无法连接网络问题 从纯纯粹粹v" target="">
-		    解决 Parallels Desktop 17 无法连接网络问题 从纯纯粹粹v
+		    <a href="/posts/a1192901/" title="如何下载和安装 macOS" target="">
+		    如何下载和安装 macOS
 		    </a>
 		</li>
 	        <li class="my-links-of-blogroll-item">
-		    <a href="/posts/967669ed/" title="holer-server项目解读" target="">
-		    holer-server项目解读
+		    <a href="/posts/3238d161/" title="windows自带微软拼音中使用小鹤双拼方案" target="">
+		    windows自带微软拼音中使用小鹤双拼方案
 		    </a>
 		</li>
 	        <li class="my-links-of-blogroll-item">
-		    <a href="/posts/7ff70092/" title="做任何事都非常厉害的诀窍，这3点你记好" target="">
-		    做任何事都非常厉害的诀窍，这3点你记好
+		    <a href="/posts/13982f7d/" title="MobaXterm破解版下载安装教程" target="">
+		    MobaXterm破解版下载安装教程
 		    </a>
 		</li>
 	        <li class="my-links-of-blogroll-item">
-		    <a href="/posts/1afe5736/" title="DBeaver Ultimate Edition 免费破解使用" target="">
-		    DBeaver Ultimate Edition 免费破解使用
+		    <a href="/posts/2e3d7c07/" title="在Ubuntu下安装CUPS使惠普打印机HP M1005实现局域网手机电脑Airprint无线打印" target="">
+		    在Ubuntu下安装CUPS使惠普打印机HP M1005实现局域网手机电脑Airprint无线打印
 		    </a>
 		</li>
 	</ul>
@@ -387,27 +387,27 @@
 <li>计算机内存空间</li>
 </ol>
 <p><img src="https://cdn.jsdelivr.net/gh/swimminghao/picture@main/img/RqW68w_20210909173200.png"></p>
-<p>​        用户空间装着用户进程需要使用的资源，比如你在程序代码里开一个数组， 这个数组肯定存在用户空间;内核空间存放内核进程需要加载的系统资源， 这一些资源一般是不允许用户访问的。但是注意有的用户进程会共享一些内 核空间的资源，比如一些动态链接库等等。</p>
+<p>​		用户空间装着用户进程需要使用的资源，比如你在程序代码里开一个数组， 这个数组肯定存在用户空间;内核空间存放内核进程需要加载的系统资源， 这一些资源一般是不允许用户访问的。但是注意有的用户进程会共享一些内 核空间的资源，比如一些动态链接库等等。</p>
 <ol start="2">
 <li><p><strong>对于操作系统，进程就是一个数据结构</strong>，直接看 Linux 的源码:</p>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line"><span class="class"><span class="keyword">struct</span> <span class="title">task_struct</span> &#123;</span></span><br><span class="line">  		<span class="comment">// 进程状态</span></span><br><span class="line">      <span class="type">long</span> state; </span><br><span class="line">  		<span class="comment">// 虚拟内存结构体</span></span><br><span class="line">      <span class="class"><span class="keyword">struct</span> <span class="title">mm_struct</span> *<span class="title">mm</span>;</span> </span><br><span class="line">  		<span class="comment">// 进程号</span></span><br><span class="line">      <span class="type">pid_t</span> pid;</span><br><span class="line">      <span class="comment">// 指向父进程的指针</span></span><br><span class="line">      <span class="class"><span class="keyword">struct</span> <span class="title">task_struct</span> __<span class="title">rcu</span> *<span class="title">parent</span>;</span> </span><br><span class="line">      <span class="comment">// 一个数组，包含该进程打开的文件指针 </span></span><br><span class="line">  		<span class="class"><span class="keyword">struct</span> <span class="title">files_struct</span> *<span class="title">files</span>;</span></span><br><span class="line">&#125;;</span><br></pre></td></tr></table></figure>
 
-<p>​        其中比较有意思的是 mm 指针和 files 指针。</p>
-<p>​        mm 指针指向：进程的虚拟内存，也就是载入资源和可执行文件的地方;</p>
-<p>​        files 指针指向：一个数组，这个数组里装着所有该进程打开的文件的指针。</p>
+<p>​		其中比较有意思的是 mm 指针和 files 指针。</p>
+<p>​		mm 指针指向：进程的虚拟内存，也就是载入资源和可执行文件的地方;</p>
+<p>​		files 指针指向：一个数组，这个数组里装着所有该进程打开的文件的指针。</p>
 </li>
 </ol>
-<h2 id="二、文件描述符"><a href="#二、文件描述符" class="headerlink" title="二、文件描述符"></a>二、文件描述符</h2><p>​        <strong>每个进程被创建时，</strong> <strong>files</strong> <strong>的前三位被填入默认值，分别指向标准输入 流、标准输出流、标准错误流。我们常说的「文件描述符」就是指这个文件 指针数组的索引（0，1，2）</strong>，所以程序的文件描述符默认情况下 <strong>0 是输入，1 是输出， 2 是错误。</strong></p>
+<h2 id="二、文件描述符"><a href="#二、文件描述符" class="headerlink" title="二、文件描述符"></a>二、文件描述符</h2><p>​		<strong>每个进程被创建时，</strong> <strong>files</strong> <strong>的前三位被填入默认值，分别指向标准输入 流、标准输出流、标准错误流。我们常说的「文件描述符」就是指这个文件 指针数组的索引（0，1，2）</strong>，所以程序的文件描述符默认情况下 <strong>0 是输入，1 是输出， 2 是错误。</strong></p>
 <p><img src="https://cdn.jsdelivr.net/gh/swimminghao/picture@main/img/image-20210909224717097_20210909224717.png"></p>
-<p>​        linux一切皆文件，对于一般的计算机，输入流是键盘，输出流是显示器，错误流也是显示器， 所以现在这个进程和内核连了三根线。因为硬件都是由内核管理的，我们的 进程需要通过「系统调用」让内核进程访问硬件资源。</p>
-<p>​        如果我们写的程序需要其他资源，比如打开一个文件进行读写，这也很简 单，进行系统调用，让内核把文件打开，这个文件就会被放到 files 的第 4 个位置:</p>
+<p>​		linux一切皆文件，对于一般的计算机，输入流是键盘，输出流是显示器，错误流也是显示器， 所以现在这个进程和内核连了三根线。因为硬件都是由内核管理的，我们的 进程需要通过「系统调用」让内核进程访问硬件资源。</p>
+<p>​		如果我们写的程序需要其他资源，比如打开一个文件进行读写，这也很简 单，进行系统调用，让内核把文件打开，这个文件就会被放到 files 的第 4 个位置:</p>
 <p><img src="https://cdn.jsdelivr.net/gh/swimminghao/picture@main/img/ex9iww_20210909225018.png"></p>
 <p><strong>输入重定向</strong>：command &lt; file.txt，file[0]指向file.txt,程序从file[0]读取数据</p>
 <p><strong>输出重定向</strong>：command &gt; file.txt，file[1]指向file.txt， 程序像file[1]写入数据</p>
 <p><strong>管道符</strong>：cmd1 | cmd2 把一个进程的输出流和另一个进程的输入流接起 一条「管道」，数据就在其中传递</p>
 <p><strong>注意：</strong>一个简单的 files 数组，进程通过简单的文件描述符访问相应资源， 具体细节交于操作系统，有效解耦，优美高效。</p>
-<h2 id="三、线程是什么"><a href="#三、线程是什么" class="headerlink" title="三、线程是什么"></a>三、线程是什么</h2><p>​            之所以Linux 中线程和进程基本没有区别呢，因为从 Linux 内核的角度来看，并没有把线程和进程区别对待。<strong>都是用</strong> <strong>task_struct</strong> <strong>结构表示的，唯一的 区别就是共享的数据区域不同</strong>。</p>
-<p>​        换句话说，线程看起来跟进程没有区别，只是线程的某些数据区域和其父进 程是共享的，而子进程是拷⻉副本，而不是共享。就比如说， mm 结构 和 files 结构在线程中都是共享的，我画两张图你就明白了:</p>
+<h2 id="三、线程是什么"><a href="#三、线程是什么" class="headerlink" title="三、线程是什么"></a>三、线程是什么</h2><p>​			之所以Linux 中线程和进程基本没有区别呢，因为从 Linux 内核的角度来看，并没有把线程和进程区别对待。<strong>都是用</strong> <strong>task_struct</strong> <strong>结构表示的，唯一的 区别就是共享的数据区域不同</strong>。</p>
+<p>​		换句话说，线程看起来跟进程没有区别，只是线程的某些数据区域和其父进 程是共享的，而子进程是拷⻉副本，而不是共享。就比如说， mm 结构 和 files 结构在线程中都是共享的，我画两张图你就明白了:</p>
 <p><img src="https://cdn.jsdelivr.net/gh/swimminghao/picture@main/img/X1GvhJ_20210909230142.png"></p>
 <p><strong>注意：</strong>对于新建进程时内存区域拷 ⻉的问题，Linux 采用了 copy-on-write 的策略优化，也就是并不真正复制父 进程的内存空间，而是等到需要写操作时才去复制。<strong>所以</strong> <strong>Linux</strong> <strong>中新建进 程和新建线程都是很迅速的</strong>。</p>
 
@@ -461,13 +461,13 @@
 
           <div class="post-nav">
             <div class="post-nav-item">
-                <a href="/posts/4d79f088/" rel="prev" title="面试官：说说你了解class文件吗？">
-                  <i class="fa fa-chevron-left"></i> 面试官：说说你了解class文件吗？
+                <a href="/posts/2d4446ad/" rel="prev" title="10、【对线面试官】TreadLocal">
+                  <i class="fa fa-chevron-left"></i> 10、【对线面试官】TreadLocal
                 </a>
             </div>
             <div class="post-nav-item">
-                <a href="/posts/f0b74f41/" rel="next" title="注释书写">
-                  注释书写 <i class="fa fa-chevron-right"></i>
+                <a href="/posts/4d79f088/" rel="next" title="面试官：说说你了解class文件吗？">
+                  面试官：说说你了解class文件吗？ <i class="fa fa-chevron-right"></i>
                 </a>
             </div>
           </div>
@@ -490,7 +490,7 @@
 
 <div class="copyright">
   &copy; 
-  <span itemprop="copyrightYear">2025</span>
+  <span itemprop="copyrightYear">2026</span>
   <span class="with-love">
     <i class="fa fa-heart"></i>
   </span>
@@ -501,13 +501,13 @@
     <span class="post-meta-item-icon">
       <i class="fa fa-chart-line"></i>
     </span>
-    <span title="站点总字数">1.2m</span>
+    <span title="站点总字数">889k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
-    <span title="站点阅读时长">18:06</span>
+    <span title="站点阅读时长">13:28</span>
   </span>
 </div>
 
